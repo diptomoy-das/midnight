@@ -1,0 +1,12 @@
+{
+  "contractAddress": "7927c849b2cc23e1fcfb3cf720340214b8622cc340d2955e15920bd66f21d16a",
+  "deployedAt": "2026-02-13T14:00:26.054Z",
+  "network": "local",
+  "walletAddress": "mn_addr_undeployed1h3ssm5ru2t6eqy4g3she78zlxn96e36ms6pq996aduvmateh9p9sk96u7s",
+  "config": {
+    "indexer": "http://127.0.0.1:8088/api/v3/graphql",
+    "indexerWS": "ws://127.0.0.1:8088/api/v3/graphql/ws",
+    "node": "http://127.0.0.1:9944",
+    "proofServer": "http://127.0.0.1:6300"
+  }
+}

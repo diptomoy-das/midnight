@@ -1,0 +1,15 @@
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = false
+	logallrefupdates = true
+[branch "main"]
+	vscode-merge-base = origin/main
+[lfs]
+	repositoryformatversion = 0
+	allowincompletepush = true
+[remote "origin"]
+	url = https://github.com/diptomoy-das/midnight.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
+[lfs "https://github.com/diptomoy-das/midnight.git/info/lfs"]
+	access = basic
